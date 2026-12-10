@@ -9,7 +9,7 @@ license=('Apache 2.0')
 groups=()
 depends=('kubectl')
 source=("$url/releases/download/v$pkgver/${pkgname}_${pkgver}_linux_${arch}.tar.gz")
-sha256sums=('a926584a2506f2beff624af03d22eb742d6227e259e364e603ea2f88a791a507')
+sha256sums=('b2da505c3d06dc0bf6149fa69bc20aca96ec4ad2c6a8c53bbc7c0ba110ce3fe3')
 
 package() {
     cd "$srcdir"
